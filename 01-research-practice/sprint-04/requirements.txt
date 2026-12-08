@@ -1,0 +1,9 @@
+# Версії зафіксовано за середовищем, у якому виконано пілот і основні запуски (див. results/environment.json)
+tensorflow-cpu==2.22.0
+numpy
+scikit-learn
+pillow
+pandas
+matplotlib
+scipy
+pytest
