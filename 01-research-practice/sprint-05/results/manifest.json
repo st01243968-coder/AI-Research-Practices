@@ -1,0 +1,120 @@
+{
+ "version": "sprint-05",
+ "files": [
+  {
+   "path": "src/__init__.py",
+   "size_bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "src/analysis.py",
+   "size_bytes": 8053,
+   "sha256": "dbcf2fb870b34be9c4b0bc3c444840fc0557c3f7044cdcdc10318cb57e3720ca"
+  },
+  {
+   "path": "src/curves.py",
+   "size_bytes": 3685,
+   "sha256": "cd5ae1f5ffa419c5e15479baae2f0ade99585d112a51e288b72405997b45cced"
+  },
+  {
+   "path": "src/figures.py",
+   "size_bytes": 4626,
+   "sha256": "9f7acf349d9c8c2a7af4d1604e24eebfdaceb4c36f2b867c4aaa4ce7012d993b"
+  },
+  {
+   "path": "src/manifest.py",
+   "size_bytes": 1204,
+   "sha256": "227d6aa42130ea4b9aa09cda83dbcc7bbe50a9f923bbfb6aeff4c095c7b34676"
+  },
+  {
+   "path": "src/run_analysis.py",
+   "size_bytes": 2582,
+   "sha256": "37f679f0e377a2f110b7789d27257242f2ee50feeb39dd7422173f6cfc9d9dcf"
+  },
+  {
+   "path": "tests/__init__.py",
+   "size_bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "tests/test_analysis.py",
+   "size_bytes": 3825,
+   "sha256": "0685baf6c5d2d2dba452e29b87819753c78bb4a78eb1d481b88119e586b1c086"
+  },
+  {
+   "path": "results/completeness_report.json",
+   "size_bytes": 312,
+   "sha256": "704915b29b5a0dc2827e561ea5d7ab88f6a27bcb9f5eb2939ee1ac283a63477b"
+  },
+  {
+   "path": "results/contrasts.csv",
+   "size_bytes": 3251,
+   "sha256": "107e26df2667fc52c0e2dae8fce106ee5b9d674b47f82c74b466f46d54e508d7"
+  },
+  {
+   "path": "results/curves_E01_A.csv",
+   "size_bytes": 10888,
+   "sha256": "dd5958d5be85510b296e6ebcb0333946ca8b642ff68b28ab53db07b0a351ac84"
+  },
+  {
+   "path": "results/environment.json",
+   "size_bytes": 362,
+   "sha256": "7944fbdde21eb19ccd460f5e575d2e6ea5452893038c97476cba8394571e420a"
+  },
+  {
+   "path": "results/figures/fig_conditions_uk.png",
+   "size_bytes": 63697,
+   "sha256": "462cd374645a5cd3be60527362561897358e4d13ab7521c4eac74b41d2d9b632"
+  },
+  {
+   "path": "results/figures/fig_curves_E01_uk.png",
+   "size_bytes": 205021,
+   "sha256": "27a8ce146099dba90824a8c82b40b8e41b45bd4c72be12c7ff54d2819f45c3c6"
+  },
+  {
+   "path": "results/figures/fig_pok_designA_uk.png",
+   "size_bytes": 78339,
+   "sha256": "2e51f0f6fd9883ecc122ac8d4fb8a8b1e7f1bc9d1cbd192ff3aaa75c5e1313e7"
+  },
+  {
+   "path": "results/figures/fig_rq1_spread_uk.png",
+   "size_bytes": 76976,
+   "sha256": "f587fbb4e08cc337567dc85fdfdea2d46bcb7bfa6f9aaa9090f96784c2b45d43"
+  },
+  {
+   "path": "results/figures/fig_rq3_uk.png",
+   "size_bytes": 64230,
+   "sha256": "50826194a7b38968a9d51381d86f979d6c585208a7e5a1ac838bc5b9ced4df9f"
+  },
+  {
+   "path": "results/measurements_main.csv",
+   "size_bytes": 128233,
+   "sha256": "d36e121036ca18ddd74d9bcaa35fd0d9d6e4c6c5f483022587f371a8adeefaf6"
+  },
+  {
+   "path": "results/measurements_rq3.csv",
+   "size_bytes": 11461,
+   "sha256": "dd859af2ab3acf3ca4214d6f8c174a323a3af3f6bc552fd778f7207990a857cb"
+  },
+  {
+   "path": "results/rq1_base_spread.csv",
+   "size_bytes": 585,
+   "sha256": "0e2416ad918ecb1f55df800f394f2479fe41e6a9b0425c6369c2ce418be696c4"
+  },
+  {
+   "path": "results/rq3_summary.csv",
+   "size_bytes": 829,
+   "sha256": "5a8bfd4be13f5e3b4c41b17a8a93cea81e2242eca9ad0ca356a14987709e8978"
+  },
+  {
+   "path": "results/summary_conditions.csv",
+   "size_bytes": 6140,
+   "sha256": "d2ae686e60bd6ec77aee23c5304ab638553747c3abd4be3cd6898b539f5b9037"
+  },
+  {
+   "path": "results/verdicts.json",
+   "size_bytes": 2490,
+   "sha256": "6d92e4e837a7a76b34a9e338b0da1e89af164ceb97673b44a57d461d24e02394"
+  }
+ ]
+}
