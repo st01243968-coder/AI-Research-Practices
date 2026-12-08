@@ -1,0 +1,2 @@
+condition,design,seed,split_seed,hidden,size,second_layer,sigma,acc_test,loss_test,macro_f1_test,n_errors,acc_train_last,loss_train_last,acc_val_last,loss_val_last,gap,time_s,n_params,status
+E01,A,42,42,32,32,0,0.1,0.9333333373069763,0.1580759733915329,0.9330504923528179,4,0.9635416865348816,0.07628486305475235,0.9166666865348816,0.23996543884277344,0.030208349227905273,4.139504522000038,98435,ok
