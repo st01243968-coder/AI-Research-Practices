@@ -1,0 +1,125 @@
+[
+ {
+  "check": "SHA-256 manifest sprint-04",
+  "files": 19,
+  "mismatch": [],
+  "status": "PASS"
+ },
+ {
+  "check": "SHA-256 manifest sprint-05",
+  "files": 23,
+  "mismatch": [],
+  "status": "PASS"
+ },
+ {
+  "check": "\u041f\u043e\u0432\u043d\u043e\u0442\u0430 \u0442\u0430\u0431\u043b\u0438\u0446\u044c",
+  "E_rows": 660,
+  "E_missing": 0,
+  "duplicates": 0,
+  "nan_cells": 0,
+  "rq3_rows": 180,
+  "status": "PASS"
+ },
+ {
+  "check": "\u041f\u043e\u0432\u0442\u043e\u0440\u043d\u0435 \u043e\u0431\u0447\u0438\u0441\u043b\u0435\u043d\u043d\u044f \u0442\u0430\u0431\u043b\u0438\u0446\u044c \u0456 \u0432\u0435\u0440\u0434\u0438\u043a\u0442\u0456\u0432",
+  "max_abs_diff": 8.881784197001252e-16,
+  "text_columns_equal": true,
+  "verdicts_equal": true,
+  "tolerance": 1e-09,
+  "status": "PASS"
+ },
+ {
+  "check": "\u0412\u0456\u0434\u0442\u0432\u043e\u0440\u0435\u043d\u043d\u044f \u0433\u0440\u0430\u0444\u0456\u043a\u0456\u0432 (\u043f\u0456\u043a\u0441\u0435\u043b\u044c\u043d\u0438\u0439 \u0437\u0431\u0456\u0433)",
+  "figures": {
+   "fig_rq1_spread_uk.png": true,
+   "fig_conditions_uk.png": true,
+   "fig_pok_designA_uk.png": true,
+   "fig_rq3_uk.png": true
+  },
+  "status": "PASS"
+ },
+ {
+  "check": "\u041a\u043e\u043d\u0442\u0440\u043e\u043b\u044c\u043d\u0435 \u043f\u0435\u0440\u0435\u043d\u0430\u0432\u0447\u0430\u043d\u043d\u044f \u0432\u0438\u0431\u0456\u0440\u043a\u0438 \u0437\u0430\u043f\u0443\u0441\u043a\u0456\u0432",
+  "n_runs": 19,
+  "max_abs_diff": 2.220446049250313e-16,
+  "runs": [
+   {
+    "run": "E01/A/0",
+    "max_abs_diff": 9.71445146547012e-17
+   },
+   {
+    "run": "E01/A/1",
+    "max_abs_diff": 1.1102230246251565e-16
+   },
+   {
+    "run": "E01/A/2",
+    "max_abs_diff": 8.326672684688674e-17
+   },
+   {
+    "run": "E01/A/3",
+    "max_abs_diff": 1.1102230246251565e-16
+   },
+   {
+    "run": "E01/A/4",
+    "max_abs_diff": 5.551115123125783e-17
+   },
+   {
+    "run": "E04/A/7",
+    "max_abs_diff": 1.1102230246251565e-16
+   },
+   {
+    "run": "E06/A/0",
+    "max_abs_diff": 5.551115123125783e-17
+   },
+   {
+    "run": "E06/A/1",
+    "max_abs_diff": 1.1102230246251565e-16
+   },
+   {
+    "run": "E08/B/0",
+    "max_abs_diff": 9.71445146547012e-17
+   },
+   {
+    "run": "E08/B/1",
+    "max_abs_diff": 7.28583859910259e-17
+   },
+   {
+    "run": "E10/B/3",
+    "max_abs_diff": 5.551115123125783e-17
+   },
+   {
+    "run": "E02/A/0",
+    "max_abs_diff": 2.220446049250313e-16
+   },
+   {
+    "run": "E05/B/2",
+    "max_abs_diff": 5.551115123125783e-17
+   },
+   {
+    "run": "T0/0",
+    "max_abs_diff": 5.551115123125783e-17
+   },
+   {
+    "run": "T3/0",
+    "max_abs_diff": 1.1102230246251565e-16
+   },
+   {
+    "run": "T3/1",
+    "max_abs_diff": 1.3877787807814457e-17
+   },
+   {
+    "run": "T4/2",
+    "max_abs_diff": 0.0
+   },
+   {
+    "run": "T8/0",
+    "max_abs_diff": 4.163336342344337e-17
+   },
+   {
+    "run": "T8/5",
+    "max_abs_diff": 6.938893903907228e-17
+   }
+  ],
+  "status": "FAIL"
+ }
+]
