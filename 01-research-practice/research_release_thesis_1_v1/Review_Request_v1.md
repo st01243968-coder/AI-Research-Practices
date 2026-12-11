@@ -3,17 +3,17 @@
 **Researcher:** Мельник Дмитро Сергійович  
 **Project:** Надійність висновків студентів з одиничних запусків у навчальному Colab-ноутбуці (AI Research Practices, 7 спринтів)  
 **Manuscript title:** Teaching Image Pattern Recognition with a Simple Neural Network in Google Colab and Interactive Visualization Platforms: How Reliable Are Conclusions Drawn from a Single Run?  
-**GitHub fork / commit:** https://github.com/st01243968-coder/AI-Research-Practices, гілка `sprint7`; останній commit гілки  
-**Submission date:** 
+**GitHub fork / commit:** st01243968-coder/AI-Research-Practices, гілка `sprint7`; останній commit гілки  
+**Submission date:** 2026-12-11  
 
 ## Files submitted for scientific review
 
-- [x] Manuscript v1.0 — `research_release_v1/Short_Manuscript_v1.docx`
-- [x] Conference Abstract v1.0 — `research_release_v1/Conference_Abstract_v1.md`
-- [x] Experimental Protocol — `sprint-03/Experimental_Protocol_v1.md`
-- [x] Experimental Results / figures — `sprint-05/Experimental_Results_v1.md`, `sprint-05/results/`, `sprint-07/figures/`
-- [x] Reproducibility Report — `sprint-06/Reproducibility_Report_v1.md`
-- [x] Research Package README, manifest, code, environment — `research_release_v1/README.md`, `sprint-07/artifact_manifest.csv`, `sprint-04/`, `sprint-05/results/environment.json`
+- [x] Manuscript v1.0 — `research_release_thesis_1_v1/Short_Manuscript_v1.docx`
+- [x] Conference Abstract v1.0 — `research_release_thesis_1_v1/Conference_Abstract_v1.md`
+- [x] Experimental Protocol — `sprint-03/Experimental_Protocol_Thesis_1_v1.md`
+- [x] Experimental Results / figures — `sprint-05/Experimental_Results_Thesis_1_v1.md`, `sprint-05/code_thesis_1/results/`, `sprint-07/research_release_thesis_1_v1/figures/`
+- [x] Reproducibility Report — `sprint-06/Reproducibility_Report_Thesis_1_v1.md`
+- [x] Research Package README, manifest, code, environment — `research_release_thesis_1_v1/README.md`, `sprint-07/research_release_thesis_1_v1/artifact_manifest.csv`, `sprint-04/`, `sprint-05/code_thesis_1/results/environment.json`
 
 ## Questions for scientific review
 
