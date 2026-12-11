@@ -6,7 +6,7 @@ from sklearn.neural_network import MLPClassifier
 from sklearn.preprocessing import StandardScaler
 import channel as C
 
-RAW = "/home/claude/thesis2/results/raw"
+RAW = "/home/thesis2/results/raw"
 y = np.load(RAW + "/labels.npy").astype(int)
 sp = np.load(RAW + "/speakers.npy")
 SPK = sorted(set(sp))
