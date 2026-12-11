@@ -23,4 +23,4 @@
 
 **Verified references (if required):** Smilkov et al. (2017), arXiv:1708.03788; Sulmont et al. (2019), doi:10.1145/3336124; Bouthillier et al. (2021), arXiv:2103.03098 (full list in the manuscript).
 
-**Figure / oral presentation plan (if applicable):** one main figure — Figure 2 of the manuscript (share of seeds in which a single-run conclusion agrees with the reference; `sprint-07/figures/fig_pok_designA_en.png`); a 5-minute oral presentation: problem (single runs) → method (30 seeds, two designs) → results (baseline spread, `P_ok`, verdict on H1′) → conclusion and limits (learning outcomes were not measured).
+**Figure / oral presentation plan (if applicable):** one main figure — Figure 2 of the manuscript (share of seeds in which a single-run conclusion agrees with the reference; `sprint-07/research_release_thesis_1_v1/figures/fig_pok_designA_en.png`); a 5-minute oral presentation: problem (single runs) → method (30 seeds, two designs) → results (baseline spread, `P_ok`, verdict on H1′) → conclusion and limits (learning outcomes were not measured).
