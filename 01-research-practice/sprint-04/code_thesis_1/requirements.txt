@@ -1,4 +1,4 @@
-# Версії зафіксовано за середовищем, у якому виконано пілот і основні запуски (див. results/environment.json)
+# Версії зафіксовано за середовищем, у якому виконано пілот і основні запуски (див. code_thesis_1/results/environment.json)
 tensorflow-cpu==2.22.0
 numpy
 scikit-learn
