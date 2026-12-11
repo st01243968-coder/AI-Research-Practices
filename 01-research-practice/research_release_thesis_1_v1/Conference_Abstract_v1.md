@@ -23,4 +23,4 @@
 
 **Verified references (if required):** Smilkov et al. (2017), arXiv:1708.03788; Sulmont et al. (2019), doi:10.1145/3336124; Bouthillier et al. (2021), arXiv:2103.03098 (повний список — у рукописі).
 
-**Figure / oral presentation plan (if applicable):** одна головна ілюстрація — Figure 2 рукопису (частка seed, у яких висновок з одного запуску збігається з еталонним; `sprint-07/figures/fig_pok_designA_en.png`); усний виклад 5 хв: проблема (одиничні запуски) → метод (30 seed, два дизайни) → результат (розкид бази, `P_ok`, вердикт H1′) → висновок і межі (навчальний ефект не вимірювали).
+**Figure / oral presentation plan (if applicable):** одна головна ілюстрація — Figure 2 рукопису (частка seed, у яких висновок з одного запуску збігається з еталонним; `sprint-07/research_release_thesis_1_v1/figures/fig_pok_designA_en.png`); усний виклад 5 хв: проблема (одиничні запуски) → метод (30 seed, два дизайни) → результат (розкид бази, `P_ok`, вердикт H1′) → висновок і межі (навчальний ефект не вимірювали).
