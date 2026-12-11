@@ -6,7 +6,7 @@
 ## 1. Research Context
 
 **Тема та автор:** Teaching Image Pattern Recognition with a Simple Neural Network in Google Colab and Interactive Visualization Platforms. Мельник Д. С. (керівник: Швец В. А.).  
-**Посилання на Research Proposal:** [`../sprint-02/Research_Proposal_v1.md`](../sprint-02/Research_Proposal_v1.md)  
+**Посилання на Research Proposal:** [`../sprint-02/Research_Proposal_Thesis_1_v1.md`](../sprint-02/Research_Proposal_Thesis_1_v1.md)  
 **Research Problem / Research Gap:** студент робить висновок про вплив параметра з одного запуску на тесті з 60 зображень; у проаналізованому корпусі (S1–S8) немає кількісної оцінки надійності такого висновку для типових налаштувань навчального Colab-ноутбука.  
 **Гіпотеза H1′:** для порівнянь із великою різницею ємності моделі (1–2 проти 32 прихованих нейронів) одиничний запуск із фіксованим seed майже завжди дає правильний висновок, а для порівнянь з малою різницею (шум, другий шар, розмір зображення) — істотно частіше хибний або невизначений.
 
