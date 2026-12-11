@@ -15,9 +15,9 @@ tests/test_analysis.py          # перевірка аналізу на син�
 
 ```bash
 cd 01-research-practice/sprint-04
-python -m src.run_experiments --config configs/main.json --out ../sprint-05/results/measurements_main.csv
-python -m src.rq3_toy --config configs/rq3.json --out ../sprint-05/results/measurements_rq3.csv
-cd ../sprint-05
+python -m src.run_experiments --config configs/main.json --out ../sprint-05/code_thesis_1/results/measurements_main.csv
+python -m src.rq3_toy --config configs/rq3.json --out ../sprint-05/code_thesis_1/results/measurements_rq3.csv
+cd ../sprint-05/code_thesis_1
 python -m src.run_analysis --main results/measurements_main.csv --rq3 results/measurements_rq3.csv --out results --lang uk
 python -m src.curves --out results
 python -m pytest -q tests && python -m src.manifest
