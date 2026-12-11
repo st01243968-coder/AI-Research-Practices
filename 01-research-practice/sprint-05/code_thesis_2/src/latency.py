@@ -8,8 +8,8 @@ from sklearn.preprocessing import StandardScaler
 from features import utterance_vector
 from sphinx_asr import make_decoder, recognize
 
-RAW = "/homethesis2/results/raw"
-FILES = sorted(glob.glob("/homethesis2/data/fsdd/recordings/*.wav"))
+RAW = "/home/thesis2/results/raw"
+FILES = sorted(glob.glob("/home/thesis2/data/fsdd/recordings/*.wav"))
 y = np.load(RAW + "/labels.npy").astype(int); sp = np.load(RAW + "/speakers.npy")
 X = np.load(RAW + "/X_clean.npy"); tr = sp != "george"
 sc = StandardScaler().fit(X[tr])
@@ -28,4 +28,4 @@ q = lambda v: {"median_ms": float(np.median(v)), "p95_ms": float(np.percentile(v
 cpu = [l.split(":")[1].strip() for l in open("/proc/cpuinfo") if l.startswith("model name")][:1]
 res = {"n": len(sigs), "R1": q(t1), "R2": q(t2), "utterance_duration_s": {"mean": float(dur.mean()), "min": float(dur.min()), "max": float(dur.max())},
        "cpu": cpu, "platform": platform.platform(), "threads": 1}
-json.dump(res, open("/homethesis2/results/latency.json", "w"), indent=1); print(json.dumps(res, indent=1))
+json.dump(res, open("/home/thesis2/results/latency.json", "w"), indent=1); print(json.dumps(res, indent=1))
