@@ -4,7 +4,7 @@
 
 **Дослідження / автор / дата / версія:** Teaching Image Pattern Recognition with a Simple Neural Network in Google Colab and Interactive Visualization Platforms; Мельник Д. С.; 2026-12-08; v1.0.
 
-**Посилання на Experimental Protocol, код і Experimental Results:** [Protocol](../sprint-03/Experimental_Protocol_v1.md); код і конфігурації — [`../sprint-04/`](../sprint-04/) (`src/`, `configs/main.json`, `configs/rq3.json`), аналітичний код — [`../sprint-05/src/`](../sprint-05/src/); [Experimental Results](../sprint-05/Experimental_Results_v1.md).
+**Посилання на Experimental Protocol, код і Experimental Results:** [Protocol](../sprint-03/Experimental_Protocol_Thesis_1_v1.md); код і конфігурації — [`../sprint-04/code_thesis_1/`](../sprint-04/code_thesis_1/) (`src/`, `configs/main.json`, `configs/rq3.json`), аналітичний код — [`../sprint-05/code_thesis_1/src/`](../sprint-05/code_thesis_1/src/); [Experimental Results](../sprint-05/Experimental_Results_Thesis_1_v1.md).
 
 ## 1. Об'єкт та межі перевірки
 
@@ -14,11 +14,11 @@
 
 ## 2. Вхідні артефакти та середовище
 
-**Дані / версії / контрольні суми / дозволені способи доступу:** `circles_96x96.zip`, 515 395 байт, SHA-256 `5d465e2fcf7814b4e45b0252a1b5fb38933ea963deef82da1504f143a9acd167` (`../sprint-04/data/SHA256SUMS`); синтетичні зображення, у репозиторії. Маніфести: Sprint 4 — 19 файлів, Sprint 5 — 23 файли.
+**Дані / версії / контрольні суми / дозволені способи доступу:** `circles_96x96.zip`, 515 395 байт, SHA-256 `5d465e2fcf7814b4e45b0252a1b5fb38933ea963deef82da1504f143a9acd167` (`../sprint-04/code_thesis_1/data/SHA256SUMS`); синтетичні зображення, у репозиторії. Маніфести: Sprint 4 — 19 файлів, Sprint 5 — 23 файли.
 
-**Моделі / конфігурації / початкові значення генераторів:** `configs/main.json`, `configs/rq3.json`; seed 0–29 (основні), пілот seed 42 не входить до вибірки; поділ 80/20 зі стратифікацією (Design A — seed 42; Design B — seed = seed запуску); `keras.utils.set_random_seed`, `enable_op_determinism`; бутстреп-seed 20261208.
+**Моделі / конфігурації / початкові значення генераторів:** `code_thesis_1/configs/main.json`, `code_thesis_1/configs/rq3.json`; seed 0–29 (основні), пілот seed 42 не входить до вибірки; поділ 80/20 зі стратифікацією (Design A — seed 42; Design B — seed = seed запуску); `keras.utils.set_random_seed`, `enable_op_determinism`; бутстреп-seed 20261208.
 
-**Python, бібліотеки, платформа, команда або порядок запуску:** Python 3.13.18, TensorFlow-CPU 2.22.0, Keras 3.16.0, NumPy 2.5.3, scikit-learn 1.9.1, pandas 3.0.5, SciPy 1.18.1, Matplotlib 3.11.2; Linux x86_64, 2 ядра CPU, без GPU (`../sprint-05/results/environment.json`). Команда (з теки `sprint-06`): `PYTHONPATH=. python -m src.audit --out <тека> --tmp <тека для тимчасових графіків>`.
+**Python, бібліотеки, платформа, команда або порядок запуску:** Python 3.13.18, TensorFlow-CPU 2.22.0, Keras 3.16.0, NumPy 2.5.3, scikit-learn 1.9.1, pandas 3.0.5, SciPy 1.18.1, Matplotlib 3.11.2; Linux x86_64, 2 ядра CPU, без GPU (`../sprint-05/code_thesis_1/results/environment.json`). Команда (з теки `sprint-06`): `PYTHONPATH=. python -m src.audit --out <тека> --tmp <тека для тимчасових графіків>`.
 
 ## 3. Протокол контрольної перевірки
 
@@ -34,7 +34,7 @@
 
 **Максимальні числові відхилення, обґрунтування допуску:** повторне обчислення — 8,9·10⁻¹⁶; перенавчання — 2,2·10⁻¹⁶ (дрібніше за точність представлення чисел float64 у таблицях); допуск 10⁻⁹ узято для порівняння дійсних чисел (вибір автора, не з Protocol); між ним і виміряними відхиленнями шість порядків. Усі запуски дали ті самі `n_errors`, `n_params` і ту саму `acc_test` у межах цього допуску, тобто висновки про `P_ok` і вердикти не залежать від відхилень.
 
-**Помилки, неповні перевірки та їхні причини:** у першому запуску аудиту перевірку перенавчання було налаштовано на критерій «відхилення дорівнює 0». Він дав **FAIL** при макс. відхиленні 2,2·10⁻¹⁶. У Protocol і Implementation Report числового критерію збігу для перенавчання не зафіксовано; критерій «= 0» був вибором автора аудиту й не збігався з допуском 10⁻⁹, застосованим у перевірці 3. Для узгодженості перевірку 5 перевели на той самий допуск 10⁻⁹ і повторили аудит повністю (на 19 тих самих запусках; результат збігся). Обидва звіти збережено: `results/audit_report_run1_strict.json` (FAIL за критерієм «= 0») і `results/audit_report.json` (допуск 10⁻⁹; поле `bitwise_identical: false`). Зміна стосується лише критерію збігу відтворення, не даних і не критеріїв H1′. Під час аудиту TensorFlow виводив у stderr попередження про невідомий атрибут операції `MapDataset` — на значення вимірювань воно не вплинуло (результати збіглися).
+**Помилки, неповні перевірки та їхні причини:** у першому запуску аудиту перевірку перенавчання було налаштовано на критерій «відхилення дорівнює 0». Він дав **FAIL** при макс. відхиленні 2,2·10⁻¹⁶. У Protocol і Implementation Report числового критерію збігу для перенавчання не зафіксовано; критерій «= 0» був вибором автора аудиту й не збігався з допуском 10⁻⁹, застосованим у перевірці 3. Для узгодженості перевірку 5 перевели на той самий допуск 10⁻⁹ і повторили аудит повністю (на 19 тих самих запусках; результат збігся). Обидва звіти збережено: `code_thesis_1/results/audit_report_run1_strict.json` (FAIL за критерієм «= 0») і `code_thesis_1/results/audit_report.json` (допуск 10⁻⁹; поле `bitwise_identical: false`). Зміна стосується лише критерію збігу відтворення, не даних і не критеріїв H1′. Під час аудиту TensorFlow виводив у stderr попередження про невідомий атрибут операції `MapDataset` — на значення вимірювань воно не вплинуло (результати збіглися).
 
 ## 4. Висновок
 
@@ -42,6 +42,6 @@
 
 **Що залишається невстановленим:** відтворення поза цим середовищем (Colab, інші версії TensorFlow/Keras, GPU); відтворення решти 821 запуску; побітова ідентичність (не встановлена: відхилення ненульові, але на рівні 10⁻¹⁶). Пілот Sprint 4 і заняття в Colab (той самий seed 42) дали різні `acc_test` (0,933 проти 0,967) — це підтверджує, що відтворення між середовищами не гарантоване, і ми його не стверджуємо.
 
-**Посилання на файли аудиту:** `results/audit_report.json`; `results/audit_report_run1_strict.json`; код — `src/audit.py`.
+**Посилання на файли аудиту:** `code_thesis_1/results/audit_report.json`; `code_thesis_1/results/audit_report_run1_strict.json`; код — `code_thesis_1/src/audit.py`.
 
 **Питання для керівника:** (1) чи достатньо вибіркового перенавчання (19 із 840) для статусу відтворюваності, чи потрібне повне перенавчання; (2) чи потрібна перевірка в Colab до подання рукопису.
