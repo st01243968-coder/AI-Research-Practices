@@ -1,0 +1,8 @@
+{
+ "note": "Перша перевірка (до виправлення стану декодера R2): вибірка 60 записів x 6 умов",
+ "features_max_abs_diff": 0.0,
+ "sphinx_mismatches": 40,
+ "recordings_x_conditions_checked": 360,
+ "retrain_prediction_mismatches": 0,
+ "table_max_abs_diff": 1.1e-16
+}
