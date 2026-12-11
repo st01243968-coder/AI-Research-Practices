@@ -2,7 +2,7 @@
 import json, sys, numpy as np, pandas as pd
 import channel as C
 
-RAW = "/home/claude/thesis2/results/raw"; OUT = sys.argv[1] if len(sys.argv) > 1 else "/home/claude/thesis2/results"
+RAW = "/home/thesis2/results/raw"; OUT = sys.argv[1] if len(sys.argv) > 1 else "/home/thesis2/results"
 y = np.load(RAW + "/labels.npy").astype(int); sp = np.load(RAW + "/speakers.npy"); SPK = sorted(set(sp)); N = len(y)
 pred = np.load(RAW + "/pred_R1.npy")                    # (2, 5, 21, N)
 corr1 = (pred == y[None, None, None, :]).mean(axis=1)    # (2, 21, N)
