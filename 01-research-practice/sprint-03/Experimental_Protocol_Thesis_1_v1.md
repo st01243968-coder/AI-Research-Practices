@@ -55,7 +55,7 @@
 
 **Алгоритми:** MLP: `Input` → `GaussianNoise(σ)` → `Flatten` → `Dense(H, relu)` [→ `Dense(32, relu)`] → `Dense(3, softmax)`.  
 **Baseline / Reference Condition:** E01 — еталонна умова для всіх контрастів (роль: reference; конфігурація ноутбука заняття). Пілот Sprint 4: E01, Design A, seed 42 (повторює запуск із заняття; у основну вибірку не входить).  
-**Навчання / tuning:** tuning немає; всі гіперпараметри фіксовані в `configs/`.  
+**Навчання / tuning:** tuning немає; всі гіперпараметри фіксовані в `code_thesis_1/configs/`.  
 **Механізм впливу:** зміна одного фактора відносно E01 за раз, однаковий поділ і seed.
 
 ### Experimental Matrix
@@ -140,9 +140,9 @@
 
 ## 8. Reproducibility and Artifacts
 
-**Середовище:** Python, TensorFlow (CPU), NumPy, scikit-learn, Pillow, pandas, matplotlib; точні версії фіксуємо в `requirements.txt` і `results/environment.json` (Sprint 4).  
-**Дані, конфігурації, seed:** `data/circles_96x96.zip` + `data/SHA256SUMS`, `configs/*.json` (умови, seed).  
-**Зберігання:** персональний fork `st01243968-coder/AI-Research-Practices`, гілки `sprint1`–`sprint7`; код у `01-research-practice/sprint-04/src/`, результати у `sprint-05/results/`.  
+**Середовище:** Python, TensorFlow (CPU), NumPy, scikit-learn, Pillow, pandas, matplotlib; точні версії фіксуємо в `code_thesis_1/requirements.txt` і `code_thesis_1/results/environment.json` (Sprint 4).  
+**Дані, конфігурації, seed:** `code_thesis_1/data/circles_96x96.zip` + `code_thesis_1/data/SHA256SUMS`, `code_thesis_1/configs/*.json` (умови, seed).  
+**Зберігання:** персональний fork `st01243968-coder/AI-Research-Practices`, гілки `sprint1`–`sprint7`; код у `01-research-practice/sprint-04/code_thesis_1/src/`, результати у `sprint-05/code_thesis_1/results/`.  
 **Команди запуску (попередньо):** `python -m src.run_experiments --config configs/main.json`; `python -m src.analyze`; тести `pytest`.  
 **Публікація:** код, дані (власний набір автора), результати й звіти можна публікувати; персональних даних немає.
 
