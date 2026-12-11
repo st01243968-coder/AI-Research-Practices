@@ -1,5 +1,5 @@
 """Криві навчання E01 (Design A) для перших 5 seed: повторний запуск з тими самими seed, зі збереженням history.
-Використовує код Sprint 4 (../sprint-04/src). Запуск: python -m src.curves --out results"""
+Використовує код Sprint 4 (../sprint-04/code_thesis_1/src). Запуск: python -m src.curves --out results"""
 import argparse
 import csv
 import json
