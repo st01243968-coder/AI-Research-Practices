@@ -3,9 +3,9 @@
 **AI Research Practices · Sprint 2**
 
 **Topic:** Teaching Image Pattern Recognition with a Simple Neural Network in Google Colab and Interactive Visualization Platforms (фокус: надійність висновків студента з Colab-експериментів)  
-**Research Hypothesis / Questions:** H1 і RQ1–RQ3 зі Sprint 1 (`../sprint-01/Research_Problem_Statement.md`); уточнення — у `Research_Proposal_v1.md`.  
+**Research Hypothesis / Questions:** H1 і RQ1–RQ3 зі Sprint 1 (`../sprint-01/Research_Problem_Statement_Thesis_1.md`); уточнення — у `Research_Proposal_Thesis_1_v1.md`.  
 **Search sources / date:** web-пошук (WebSearch) і первинні сторінки джерел (arXiv, Crossref, сторінки конференцій, репозиторії авторів), 2026-12-08.  
-**Search terms and selection criteria:** див. розділ 2 у `Research_Proposal_v1.md`. Кожен запис звірено за первинною сторінкою (автори, рік, видання, DOI/ID); результати наведено лише ті, що є у перевіреному тексті або анотації. Умовні позначки: `not reported` — у джерелі не наведено; `not assessed` — джерело цього не досліджувало.
+**Search terms and selection criteria:** див. розділ 2 у `Research_Proposal_Thesis_1_v1.md`. Кожен запис звірено за первинною сторінкою (автори, рік, видання, DOI/ID); результати наведено лише ті, що є у перевіреному тексті або анотації. Умовні позначки: `not reported` — у джерелі не наведено; `not assessed` — джерело цього не досліджувало.
 
 | Source ID / DOI | Research Question | Data / Algorithms | Noise / Intervention | Metrics / Protocol | Findings | Limitations | Relevance to Our RQ |
 |---|---|---|---|---|---|---|---|
