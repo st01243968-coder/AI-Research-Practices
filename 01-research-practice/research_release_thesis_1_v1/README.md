@@ -12,21 +12,21 @@
 | `Short_Manuscript_v1.docx` | короткий рукопис (англійською) |
 | `Conference_Abstract_v1.md` | тези |
 | `Review_Request_v1.md` | звернення до керівника та таблиця опрацювання зауважень |
-| `LICENSE` | права використання (ліцензію ще не обрано) |
+| `LICENSE` | права використання |
 | `README.md` | цей опис |
 
 ## Research Package (поза цією текою, у `01-research-practice/`)
 
 | Артефакт | Розташування |
 |---|---|
-| Проблема, пропозиція, огляд літератури | `sprint-01/`, `sprint-02/` (`Literature_Review_Matrix.md`, `references.bib`) |
-| Експериментальний протокол | `sprint-03/Experimental_Protocol_v1.md` |
-| Код, конфігурації, дані, тести, `requirements.txt` | `sprint-04/` (`src/`, `configs/`, `data/circles_96x96.zip`, `tests/`) |
-| Вимірювання, підсумкові таблиці, графіки, вердикти | `sprint-05/results/`, `sprint-05/Experimental_Results_v1.md` |
-| Аудит відтворюваності | `sprint-06/Reproducibility_Report_v1.md`, `sprint-06/results/audit_report*.json`, `sprint-06/src/audit.py` |
-| Results and Discussion | `sprint-06/Results_and_Discussion_v1.md` |
-| Англомовні графіки рукопису | `sprint-07/figures/` |
-| Реєстр артефактів із SHA-256 | `sprint-07/artifact_manifest.csv` |
+| Проблема, пропозиція, огляд літератури | `sprint-01/`, `sprint-02/` (`Literature_Review_Matrix_Thesis_1.md`, `references_Thesis_1.bib`) |
+| Експериментальний протокол | `sprint-03/Experimental_Protocol_Thesis_1_v1.md` |
+| Код, конфігурації, дані, тести, `requirements.txt` | `sprint-04/code_thesis_1/` (`src/`, `configs/`, `data/circles_96x96.zip`, `tests/`) |
+| Вимірювання, підсумкові таблиці, графіки, вердикти | `sprint-05/code_thesis_1/results/`, `sprint-05/Experimental_Results_v1.md` |
+| Аудит відтворюваності | `sprint-06/Reproducibility_Report_Thesis_1_v1.md`, `sprint-06/code_thesis_1/results/audit_report*.json`, `sprint-06/code_thesis_1/src/audit.py` |
+| Results and Discussion | `sprint-06/Results_and_Discussion_Thesis_1_v1.md` |
+| Англомовні графіки рукопису | `sprint-07/research_release_thesis_1_v1/figures/` |
+| Реєстр артефактів із SHA-256 | `sprint-07/research_release_thesis_1_v1/artifact_manifest.csv` |
 
 ## Порядок відтворення
 
