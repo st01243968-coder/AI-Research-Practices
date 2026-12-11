@@ -5,26 +5,26 @@
 ## 1. Research Context
 
 **Тема / автор:** Teaching Image Pattern Recognition with a Simple Neural Network in Google Colab and Interactive Visualization Platforms; Мельник Д. С.  
-**Документи:** [Research Proposal](../sprint-02/Research_Proposal_v1.md), [Experimental Protocol](../sprint-03/Experimental_Protocol_v1.md)  
+**Документи:** [Research Proposal](../sprint-02/Research_Proposal_Thesis_1_v1.md), [Experimental Protocol](../sprint-03/Experimental_Protocol_Thesis_1_v1.md)  
 **H1′ та Research Questions:** див. Protocol, п. 1–2 (RQ1 — розкид; RQ2 — надійність одиничного запуску; RQ3 — принцип «прихований шар» у Colab).  
-**Версія реалізації / дата:** 1.0 / 2026-12-08
+**Версія реалізації / дата:** 1.0 / 2026-12-11
 
 ## 2. Protocol → Implementation Map
 
 | Вимога протоколу | Файл / функція | Перевірка | Статус |
 |---|---|---|---|
-| Дані та split | `src/data.py`: `load_dataset`, `split_data` | `test_data_integrity`, `test_load_shapes_range_and_archive_unchanged`, `test_split_stratified_disjoint_reproducible`, `test_split_same_across_conditions` | Реалізовано, тести пройдено |
+| Дані та split | `code_thesis_1/src/data.py`: `load_dataset`, `split_data` | `test_data_integrity`, `test_load_shapes_range_and_archive_unchanged`, `test_split_stratified_disjoint_reproducible`, `test_split_same_across_conditions` | Реалізовано, тести пройдено |
 | Preprocessing / leakage | `load_dataset` (RGB, resize, /255); шум лише в моделі | `test_training_does_not_modify_test_data`, `test_noise_only_in_training` | Реалізовано, тести пройдено |
-| Baseline та моделі | `src/models.py`: `build_mlp`; `configs/main.json` (E01–E11) | `test_param_counts`, `test_conditions_change_one_factor` | Реалізовано, тести пройдено |
-| Налаштування / валідація | tuning відсутній; `validation_split=0,2` у `fit` | параметри зафіксовано в `configs/main.json` | Не застосовується (за протоколом) |
+| Baseline та моделі | `code_thesis_1/src/models.py`: `build_mlp`; `code_thesis_1/configs/main.json` (E01–E11) | `test_param_counts`, `test_conditions_change_one_factor` | Реалізовано, тести пройдено |
+| Налаштування / валідація | tuning відсутній; `validation_split=0,2` у `fit` | параметри зафіксовано в `code_thesis_1/configs/main.json` | Не застосовується (за протоколом) |
 | Експериментальний вплив | `GaussianNoise(σ)`; фактори H, S, шар, σ у конфігурації | `test_noise_only_in_training`, `test_conditions_change_one_factor` | Реалізовано, тести пройдено |
 | Метрики / повторення | `train_and_evaluate`, `run_experiments.py` (30 seed, Design A/B, відновлення) | `test_metric_consistency` | Реалізовано, тести пройдено |
-| RQ3 (T) | `src/rq3_toy.py`, `configs/rq3.json` | `test_rq3_models`, технічний пілот | Реалізовано |
-| Відтворюваність | `set_determinism`, `enable_op_determinism`, `src/manifest.py` | `test_seed_reproducibility`, повторний пілот | Реалізовано, перевірено |
+| RQ3 (T) | `code_thesis_1/src/rq3_toy.py`, `code_thesis_1/configs/rq3.json` | `test_rq3_models`, технічний пілот | Реалізовано |
+| Відтворюваність | `set_determinism`, `enable_op_determinism`, `code_thesis_1/src/manifest.py` | `test_seed_reproducibility`, повторний пілот | Реалізовано, перевірено |
 
 ## 3. Data & Preprocessing
 
-**Походження, версія й умови використання:** `data/circles_96x96.zip` (515 395 байт, SHA-256 `5d465e2f…d167`): 300 PNG 96×96 RGB, по 100 на клас (`green`, `red`, `yellow`). Набір — синтетичні кола, розданий студентам; ліцензію не визначено, персональних даних немає.  
+**Походження, версія й умови використання:** `code_thesis_1/data/circles_96x96.zip` (515 395 байт, SHA-256 `5d465e2f…d167`): 300 PNG 96×96 RGB, по 100 на клас (`green`, `red`, `yellow`). Набір — синтетичні кола, розданий студентам; ліцензію не визначено, персональних даних немає.  
 **Поділ:** `train_test_split(test_size=0,2, stratify=y, random_state=r)`: 240/60 (по 20 тестових зображень на клас); Design A — `r=42`, Design B — `r` дорівнює seed. Валідація — останні 20 % навчальних масивів (`validation_split`), 48 зображень.  
 **Обробка ознак і leakage:** єдині перетворення — `resize` і ділення на 255 (параметрів, що навчаються на даних, немає). Шум додається лише в `GaussianNoise` під час навчання; тестовий набір не змінюється (хеш масиву до/після навчання збігається).
 
@@ -32,12 +32,12 @@
 
 **Baseline Model (E01):** `GaussianNoise(0,1)` → `Flatten` → `Dense(32, relu)` → `Dense(3, softmax)`, 98 435 параметрів; Adam (0,001), батч 16, 30 епох, `sparse_categorical_crossentropy`, 32×32.  
 **Простір пошуку / CV:** немає; tuning не виконувався, усі значення задано протоколом.  
-**Фіксація:** параметри — в `configs/`, seed — в конфігурації й CSV, моделі окремо не зберігаємо (кожен запуск вимірює лише метрики).  
+**Фіксація:** параметри — в `code_thesis_1/configs/`, seed — в конфігурації й CSV, моделі окремо не зберігаємо (кожен запуск вимірює лише метрики).  
 **Test Set не використовувався для tuning:** підтверджується відсутністю будь-якого вибору налаштувань за метриками тесту; пілотні значення тесту не вплинули на конфігурацію.
 
 ## 5. Implementation Checks
 
-Команда `python -m pytest -q tests` (середовище з `results/environment.json`): **14 passed** за ≈ 9 с.
+Команда `python -m pytest -q tests` (середовище з `code_thesis_1/results/environment.json`): **14 passed** за ≈ 9 с.
 
 | Тест | Очікуваний результат | Фактичний результат | Пройдено? |
 |---|---|---|---|
@@ -69,9 +69,9 @@
 ## 7. Reproducibility & Artifacts
 
 **Структура:** див. `README.md` у цій теці; гілка `sprint4` у `st01243968-coder/AI-Research-Practices`.  
-**Середовище:** Python 3.13.18, TensorFlow(CPU) 2.22.0, Keras 3.16.0, NumPy 2.5.3, scikit-learn 1.9.1, Pillow 13.0.0, pandas 3.0.5 (`results/environment.json`, `requirements.txt`); CPU, 2 ядра; `tf.config.experimental.enable_op_determinism()`.  
-**Команди:** див. `README.md`.  
-**Артефакти:** `results/manifest.json` (SHA-256 19 файлів).  
+**Середовище:** Python 3.13.18, TensorFlow(CPU) 2.22.0, Keras 3.16.0, NumPy 2.5.3, scikit-learn 1.9.1, Pillow 13.0.0, pandas 3.0.5 (`code_thesis_1/results/environment.json`, `code_thesis_1/requirements.txt`); CPU, 2 ядра; `tf.config.experimental.enable_op_determinism()`.  
+**Команди:** див. `code_thesis_1/README.md`.  
+**Артефакти:** `code_thesis_1/results/manifest.json` (SHA-256 19 файлів).  
 **Обмеження публікації:** обмежень немає (власний набір даних); ліцензія набору не визначена автором.
 
 ## 8. Deviations from Experimental Protocol
