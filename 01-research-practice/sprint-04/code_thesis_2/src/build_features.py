@@ -5,8 +5,8 @@ import channel as C
 from features import utterance_vector
 from sphinx_asr import make_decoder, recognize
 
-DATA = "/home/claude/thesis2/data/fsdd/recordings"
-OUT = "/home/claude/thesis2/results/raw"
+DATA = "/home/thesis2/data/fsdd/recordings"
+OUT = "/home/thesis2/results/raw"
 FILES = sorted(glob.glob(DATA + "/*.wav"))
 NAMES = [os.path.basename(f)[:-4] for f in FILES]
 
