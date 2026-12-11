@@ -44,7 +44,7 @@ def test_conditions_count():
 
 
 def test_loso_folds_have_disjoint_speakers_and_cover_data():
-    sp = np.load("/home/claude/thesis2/results/raw/speakers.npy")
+    sp = np.load("/home/thesis2/results/raw/speakers.npy")
     spk = sorted(set(sp)); seen = np.zeros(len(sp), int)
     for s in spk:
         te = sp == s; seen += te
@@ -53,5 +53,5 @@ def test_loso_folds_have_disjoint_speakers_and_cover_data():
 
 
 def test_stored_predictions_complete():
-    p = np.load("/home/claude/thesis2/results/raw/pred_R1.npy")
+    p = np.load("/home/thesis2/results/raw/pred_R1.npy")
     assert p.shape == (2, 5, 21, 3000) and (p >= 0).all() and (p <= 9).all()
