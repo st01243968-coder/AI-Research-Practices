@@ -8,7 +8,7 @@
 - **Student:** Мельник Дмитро Сергійович, магістрант, кафедра штучного інтелекту
 - **Scientific supervisor:** Швец Валеріан Анатолійович
 - **Date / Version:** 
-- **Related artifact:** [`Research_Problem_Statement.md` (Sprint 1)](../sprint-01/Research_Problem_Statement.md)
+- **Related artifact:** [`Research_Problem_Statement_Thesis_1.md` (Sprint 1)](../sprint-01/Research_Problem_Statement_Thesis_1.md)
 
 ## 1. Research Problem
 
@@ -22,7 +22,7 @@
 - **Keywords / queries (англійською):** *interactive visualization neural networks education; TensorFlow Playground; CNN Explainer; Teachable Machine; teaching machine learning instructors; Google Colaboratory performance deep learning; training with noise regularization; variance in machine learning benchmarks; reproducibility of Jupyter notebooks*. Компоненти теми: об'єкт (MLP, класифікація зображень), властивість (надійність висновку, відтворюваність), фактор (нейрони, розмір зображення, шар, шум, seed), домен (навчання ШІ, Colab, інтерактивні платформи).
 - **Inclusion / exclusion criteria:** включаємо роботи з перевіреними бібліографічними даними, що стосуються (а) інтерактивних платформ і безкодових інструментів у навчанні МН, (б) Colab/ноутбуків як середовища, (в) шуму як регуляризації, (г) варіативності результатів навчання.
 - **Selected scientific publications:** 8 (S1–S8). Пошук цілеспрямований, не систематичний.
-- **Literature Review Matrix:** [`Literature_Review_Matrix.md`](Literature_Review_Matrix.md)
+- **Literature Review Matrix:** [`Literature_Review_Matrix_Thesis_1.md`](Literature_Review_Matrix_Thesis_1.md)
 - **Mendeley:** імпортовано `references.bib` в Mendeley.
 
 ## 3. Analytical Literature Review
