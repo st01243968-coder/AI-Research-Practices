@@ -23,7 +23,7 @@
 - **Inclusion / exclusion criteria:** включаємо роботи з перевіреними бібліографічними даними, що стосуються (а) інтерактивних платформ і безкодових інструментів у навчанні МН, (б) Colab/ноутбуків як середовища, (в) шуму як регуляризації, (г) варіативності результатів навчання.
 - **Selected scientific publications:** 8 (S1–S8). Пошук цілеспрямований, не систематичний.
 - **Literature Review Matrix:** [`Literature_Review_Matrix_Thesis_1.md`](Literature_Review_Matrix_Thesis_1.md)
-- **Mendeley:** імпортовано `references.bib` в Mendeley.
+- **Mendeley:** імпортовано `references_Thesis_1.bib` в Mendeley.
 
 ## 3. Analytical Literature Review
 
