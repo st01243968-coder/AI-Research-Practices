@@ -1,0 +1,55 @@
+{
+ "conditions": [
+  "clean",
+  "pcmu",
+  "pcma",
+  "g726_32",
+  "gsm",
+  "opus_12",
+  "opus_6",
+  "iid2_none",
+  "iid2_rep",
+  "iid5_none",
+  "iid5_rep",
+  "iid10_none",
+  "iid10_rep",
+  "iid20_none",
+  "iid20_rep",
+  "iid30_none",
+  "iid30_rep",
+  "ge10_none",
+  "ge10_rep",
+  "ge20_none",
+  "ge20_rep"
+ ],
+ "speakers": [
+  "george",
+  "jackson",
+  "lucas",
+  "nicolas",
+  "theo",
+  "yweweler"
+ ],
+ "aug_conditions_example": [
+  [
+   "pcmu",
+   "iid30_none"
+  ],
+  [
+   "g726_32",
+   "opus_6"
+  ],
+  [
+   "iid30_none",
+   "iid2_rep"
+  ],
+  [
+   "ge10_none",
+   "gsm"
+  ],
+  [
+   "ge10_rep",
+   "iid2_rep"
+  ]
+ ]
+}
