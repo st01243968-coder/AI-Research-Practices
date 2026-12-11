@@ -5,7 +5,7 @@
 ## 1. Research Context
 
 **Тема, автор, версія, дата:** Teaching Image Pattern Recognition with a Simple Neural Network in Google Colab and Interactive Visualization Platforms; Мельник Д. С.; v1.0; 2026-12-08.  
-**Документи:** [Research Proposal](../sprint-02/Research_Proposal_v1.md), [Experimental Protocol](../sprint-03/Experimental_Protocol_v1.md), [Implementation Report](../sprint-04/Implementation_Report_v1.md).  
+**Документи:** [Research Proposal](../sprint-02/Research_Proposal_Thesis_1_v1.md), [Experimental Protocol](../sprint-03/Experimental_Protocol_Thesis_1_v1.md), [Implementation Report](../sprint-04/Implementation_Report_Thesis_1_v1.md).  
 **H1′:** для порівнянь з великою різницею ємності (1–2 проти 32 прихованих нейронів) одиничний запуск майже завжди дає правильний висновок, а для порівнянь з малою різницею (шум, другий шар, розмір зображення) — істотно частіше хибний або невизначений.  
 **Research Questions:** RQ1 — розкид якості базової моделі; RQ2 — які порівняння перевищують розкид і як часто одиничний запуск помиляється; RQ3 — відтворення в Colab принципу «потрібен прихований шар / достатньо нейронів».
 
@@ -20,12 +20,12 @@
 
 | Умова / ID протоколу | План повторень | Фактично виконано | Підтвердження / файл | Відхилення |
 |---|---|---|---|---|
-| E01–E11 | 30 seed × 2 дизайни кожна | 30 × 2 кожна | `results/measurements_main.csv` | немає |
-| T0–T8 (RQ3) | 30 seed кожна | 30 кожна | `results/measurements_rq3.csv` | немає |
+| E01–E11 | 30 seed × 2 дизайни кожна | 30 × 2 кожна | `code_thesis_1/results/measurements_main.csv` | немає |
+| T0–T8 (RQ3) | 30 seed кожна | 30 кожна | `code_thesis_1/results/measurements_rq3.csv` | немає |
 
 **Заплановано / успішно / пропущено:** 660 / 660 / 0 (E); 180 / 180 / 0 (T). Статус усіх E-запусків `ok`; повторних спроб після збоїв не було.  
-**Перевірка:** без дублікатів і NaN; `acc_test = 1 − n_errors/60` (макс. відхилення 2,8·10⁻⁸); `results/completeness_report.json`. Тести аналітичного коду: 7 passed (`tests/test_analysis.py`).  
-**Виправлення технічних помилок:** не було. Запуск виконано за незміненим кодом Sprint 4 (маніфест у `../sprint-04/results/manifest.json`).
+**Перевірка:** без дублікатів і NaN; `acc_test = 1 − n_errors/60` (макс. відхилення 2,8·10⁻⁸); `code_thesis_1/results/completeness_report.json`. Тести аналітичного коду: 7 passed (`code_thesis_1/tests/test_analysis.py`).  
+**Виправлення технічних помилок:** не було. Запуск виконано за незміненим кодом Sprint 4 (маніфест у `../sprint-04/code_thesis_1/results/manifest.json`).
 
 ## 4. Results by Research Question
 
@@ -37,7 +37,7 @@
 | B (поділ змінюється) | 0,921 | 0,114 (0,062–0,148) | 0,617–1,000 | 23 зображення | 25/30 | 0/30 |
 
 Медіана `acc_test` в обох дизайнах 0,9667 (58/60 — як у запуску на занятті). Розподіл кількості помилок A: 0 — 2, 1 — 12, 2 — 6, 3 — 2, 9 — 1, 22 — 1, 24 — 1, 40 — 5; B: 0 — 2, 1 — 10, 2 — 6, 3 — 1, 4 — 5, 5 — 1, 6 — 1, 21 — 3, 23 — 1. Розподіл двомодальний: або модель навчилась (≤ 6 помилок), або ні (≥ 9). У запусках, що «зависли», втрата навчання 1,096–1,099 (ln 3 = 1,0986), точність навчання 0,28–0,37. Розкид (SD) перевищує крок тестової вибірки 1/60 = 0,0167 у ≈ 15 разів (A) і ≈ 7 разів (B) (Рис. 1, 4). Різниця `acc_val_last − acc_test` у середньому +0,004 (A) і −0,018 (B).  
-Файли: `rq1_base_spread.csv`, `figures/fig_rq1_spread_uk.png`, `figures/fig_curves_E01_uk.png`.
+Файли: `code_thesis_1/results/rq1_base_spread.csv`, `code_thesis_1/figures/fig_rq1_spread_uk.png`, `code_thesis_1/figures/fig_curves_E01_uk.png`.
 
 ### RQ2 — умови та надійність одиничного запуску
 
@@ -84,7 +84,7 @@
 | 95 % інтервал | 0,467–0,467 | 0,549–0,597 | 0,635–0,701 | 0,804–0,916 | 0,884–0,970 | 0,992–0,998 |
 | SD | 0 | 0,068 | 0,093 | 0,161 | 0,124 | 0,009 |
 
-Без прихованого шару точність однакова для всіх seed (0,467). Середня точність зростає з кількістю нейронів (Рис. 5). Різниця середніх між сусідніми H: 1→2 +0,097 [0,056; 0,137]; 2→3 +0,192 [0,127; 0,257]; 3→4 +0,069 [−0,001; 0,141]; 4→8 +0,064 [0,025; 0,112]. Файли: `rq3_summary.csv`, `figures/fig_rq3_uk.png`.
+Без прихованого шару точність однакова для всіх seed (0,467). Середня точність зростає з кількістю нейронів (Рис. 5). Різниця середніх між сусідніми H: 1→2 +0,097 [0,056; 0,137]; 2→3 +0,192 [0,127; 0,257]; 3→4 +0,069 [−0,001; 0,141]; 4→8 +0,064 [0,025; 0,112]. Файли: `code_thesis_1/results/rq3_summary.csv`, `code_thesis_1/figures/fig_rq3_uk.png`.
 
 **Час.** Середня тривалість навчання E-запуску 6,2 с, T-запуску 17,7 с (дві програми виконувались паралельно на 2 ядрах CPU; у пілоті без паралельного навантаження — 4,1–4,5 с; журнал Colab заняття — ≈ 11–14 мс на крок). Повний набір завдань ноутбука (5 значень H, 2 розміри, шар) — близько 8 запусків ≈ 1 хв.
 
@@ -124,11 +124,11 @@
 
 ## 7. Reproducibility & Artifacts
 
-**Сирі вимірювання:** `results/measurements_main.csv` (660 рядків), `results/measurements_rq3.csv` (180).  
+**Сирі вимірювання:** `code_thesis_1/results/measurements_main.csv` (660 рядків), `code_thesis_1/results/measurements_rq3.csv` (180).  
 **Підсумкові таблиці:** `summary_conditions.csv`, `rq1_base_spread.csv`, `contrasts.csv`, `rq3_summary.csv`, `verdicts.json`, `completeness_report.json`, `curves_E01_A.csv`.  
-**Графіки:** `results/figures/` (`fig_rq1_spread_uk.png`, `fig_conditions_uk.png`, `fig_pok_designA_uk.png`, `fig_rq3_uk.png`, `fig_curves_E01_uk.png`); код — `src/figures.py`, `src/curves.py`.  
-**Код, конфігурація, середовище:** `../sprint-04/` (код, `configs/main.json`, `configs/rq3.json`), `src/analysis.py`, `src/run_analysis.py`; `results/environment.json`; SHA-256 — `results/manifest.json`.  
-**Повторний запуск:** `README.md` у цій теці.  
+**Графіки:** `code_thesis_1/results/figures/` (`fig_rq1_spread_uk.png`, `fig_conditions_uk.png`, `fig_pok_designA_uk.png`, `fig_rq3_uk.png`, `fig_curves_E01_uk.png`); код — `code_thesis_1/src/figures.py`, `code_thesis_1/src/curves.py`.  
+**Код, конфігурація, середовище:** `../sprint-04/code_thesis_1/` (код, `configs/main.json`, `configs/rq3.json`), `src/analysis.py`, `src/run_analysis.py`; `results/environment.json`; SHA-256 — `results/manifest.json`.  
+**Повторний запуск:** `code_thesis_1/README.md`.  
 **Обмеження доступності:** немає (власний набір даних).
 
 ## 8. Deviations, Supervisor Review & Next Step
